@@ -23,24 +23,10 @@ analytics: true
     <em><strong>SR Silva,</strong></em> 
     <em><strong>JD Bertram,</strong></em>
     <em><strong>Y Chitalia</strong></em>    
-    <br>Journal of Medical Robotics Research. 2026 (accepted).
+    <br>Journal of Medical Robotics Research. 2026.
   </figcaption>
 </figure>
 
-<figure style="display:flex;align-items:flex-start;">
-  <img align="left" src="https://hrt-lab.github.io/assets/img/research/ProgrammableFollowtheLeader.gif" alt="photo" style="margin-right: 10px; width: 150px;">
-  <figcaption style="margin-top:0;margin-bottom:0;">
-    <a href="https://doi.org/10.48550/arXiv.2601.13177" target="_blank">Helical Tendon-Driven Continuum Robot with Programmable Follow-the-Leader Operation</a><br>
-    <em><strong>B Moradkhani,</strong></em> 
-    <em><strong>R Sankaranarayanan,</strong></em>
-    <em><strong>P Kheradmand,</strong></em>
-    <em><strong>H Jella,</strong></em> 
-    <em><strong>N Ahn,</strong></em> 
-    <em><strong>A Zemmar,</strong></em>
-    <em><strong>Y Chitalia</strong></em> 
-    <br>IEEE Robotics and Automation Letters. 2026 (under review).
-  </figcaption>
-</figure>
 
 <figure style="display:flex;align-items:flex-start;">
   <img align="left" src="https://hrt-lab.github.io/assets/img/research/concentric-tube-tendon-actuated.gif" alt="photo" style="margin-right: 10px; width: 150px;">
@@ -59,6 +45,35 @@ analytics: true
 </figure>
 
 #### Conference Papers
+<figure style="display:flex;align-items:flex-start;">
+  <img align="left" src="https://hrt-lab.github.io/assets/img/research/ProgrammableFollowtheLeader.gif" alt="photo" style="margin-right: 10px; width: 150px;">
+  <figcaption style="margin-top:0;margin-bottom:0;">
+    <a href="https://doi.org/10.48550/arXiv.2601.13177" target="_blank">Helical Tendon-Driven Continuum Robot with Programmable Follow-the-Leader Operation</a><br>
+    <em><strong>B Moradkhani,</strong></em> 
+    <em><strong>R Sankaranarayanan,</strong></em>
+    <em><strong>P Kheradmand,</strong></em>
+    <em><strong>H Jella,</strong></em> 
+    <em><strong>N Ahn,</strong></em> 
+    <em><strong>A Zemmar,</strong></em>
+    <em><strong>Y Chitalia</strong></em> 
+    <br>IEEE IROS 2026 
+  </figcaption>
+</figure>
+
+<figure style="display:flex;align-items:flex-start;">
+  <img align="left" src="https://hrt-lab.github.io/assets/img/research/ProgrammableFollowtheLeader.gif" alt="photo" style="margin-right: 10px; width: 150px;">
+  <figcaption style="margin-top:0;margin-bottom:0;">
+    <a href="https://doi.org/10.48550/arXiv.2604.05111" target="_blank">Bilinear Model Predictive Control Framework of the OncoReach, a Tendon-Driven Steerable Stylet for Brachytherapy</a><br>
+    <em><strong>P Kheradmand,</strong></em> 
+    <em><strong>B Moradkhani,</strong></em>
+    <em><strong>M M Ale Ali,</strong></em>
+    <em><strong>K Sowards,</strong></em> 
+    <em><strong>S Silva,</strong></em> 
+    <em><strong>Y Chitalia</strong></em> 
+    <br>IEEE IROS 2026 
+  </figcaption>
+</figure>
+
 <figure style="display:flex;align-items:flex-start;">
   <img align="left" src="https://hrt-lab.github.io/_pages/photos/ISMRNASA.gif" alt="photo" style="margin-right: 10px; width: 150px;">
   <figcaption style="margin-top:0;margin-bottom:0;">
