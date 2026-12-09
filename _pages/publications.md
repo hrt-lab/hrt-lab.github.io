@@ -61,7 +61,7 @@ analytics: true
 </figure>
 
 <figure style="display:flex;align-items:flex-start;">
-  <img align="left" src="https://hrt-lab.github.io/assets/img/research/ProgrammableFollowtheLeader.gif" alt="photo" style="margin-right: 10px; width: 150px;">
+  <img align="left" src="https://hrt-lab.github.io/assets/img/research/MPC_OncoReach.gif" alt="photo" style="margin-right: 10px; width: 150px;">
   <figcaption style="margin-top:0;margin-bottom:0;">
     <a href="https://doi.org/10.48550/arXiv.2604.05111" target="_blank">Bilinear Model Predictive Control Framework of the OncoReach, a Tendon-Driven Steerable Stylet for Brachytherapy</a><br>
     <em><strong>P Kheradmand,</strong></em> 
