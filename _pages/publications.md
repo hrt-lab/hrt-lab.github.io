@@ -10,7 +10,7 @@ analytics: true
 <figure style="display:flex;align-items:flex-start;">
   <img align="left" src="https://hrt-lab.github.io/assets/img/research/TAGR_RAL_GIF.gif" alt="photo" style="margin-right: 10px; width: 150px;">
   <figcaption style="margin-top:0;margin-bottom:0;">
-    <a href="https://doi.org/10.48550/arXiv.2510.23954" target="_blank">Tendon-actuated galvanometer robot (TAGR) towards minimally invasive hybrid surgical laser steering</a><br>
+    <a href="https://ieeexplore.ieee.org/abstract/document/11404171" target="_blank">Tendon-actuated galvanometer robot (TAGR) towards minimally invasive hybrid surgical laser steering</a><br>
     <em><strong>KK Yamamoto,</strong></em>   
     <em><strong>B Moradkhani,</strong></em> 
     <em><strong>TJ Zachem,</strong></em> 
@@ -19,7 +19,6 @@ analytics: true
     <br>IEEE Robotics and Automation - Letters.
   </figcaption>
 </figure>
-
 
 <figure style="display:flex;align-items:flex-start;">
   <img align="left" src="https://hrt-lab.github.io/assets/img/research/OncoReach.gif" alt="photo" style="margin-right: 10px; width: 150px;">
@@ -40,7 +39,6 @@ analytics: true
     <br>Journal of Medical Robotics Research. 2026.
   </figcaption>
 </figure>
-
 
 <figure style="display:flex;align-items:flex-start;">
   <img align="left" src="https://hrt-lab.github.io/assets/img/research/concentric-tube-tendon-actuated.gif" alt="photo" style="margin-right: 10px; width: 150px;">
