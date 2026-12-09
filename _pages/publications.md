@@ -6,7 +6,6 @@ author_profile: true
 analytics: true
 ---
 ## 2026
-#### Journal Papers
 <figure style="display:flex;align-items:flex-start;">
   <img align="left" src="https://hrt-lab.github.io/assets/img/research/TAGR_RAL_GIF.gif" alt="photo" style="margin-right: 10px; width: 150px;">
   <figcaption style="margin-top:0;margin-bottom:0;">
@@ -17,6 +16,24 @@ analytics: true
     <em><strong>PJ Codd,</strong></em> 
     <em><strong>Y Chitalia,</strong></em>
     <br>IEEE Robotics and Automation - Letters.
+  </figcaption>
+</figure>
+
+<figure style="display:flex;align-items:flex-start;">
+  <img align="left" src="https://hrt-lab.github.io/assets/img/research/Thio-Yne-Advanced-Materials.jpg" alt="photo" style="margin-right: 10px; width: 150px;">
+  <figcaption style="margin-top:0;margin-bottom:0;">
+    <a href="https://advanced.onlinelibrary.wiley.com/doi/epdf/10.1002/admt.71341" target="_blank">Thiol-yne Click Polymer Platform for Protecting Steerable Neuroendoscope Tools</a><br>
+    <em><strong>S McDonald,</strong></em>   
+    <em><strong>KK Yamamoto,</strong></em> 
+    <em><strong>Y Bu,</strong></em> 
+    <em><strong>A Camarena,</strong></em> 
+    <em><strong>TJ Zachem,</strong></em> 
+    <em><strong>I Rask,</strong></em>
+    <em><strong>Y Hsu,</strong></em> 
+    <em><strong>Y Chitalia,</strong></em>
+    <em><strong>PJ Codd,</strong></em> 
+    <em><strong>M Becker,</strong></em> 
+    <br>Advanced Materials Technologies.
   </figcaption>
 </figure>
 
