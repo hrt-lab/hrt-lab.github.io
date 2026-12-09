@@ -8,6 +8,20 @@ analytics: true
 ## 2026
 #### Journal Papers
 <figure style="display:flex;align-items:flex-start;">
+  <img align="left" src="https://hrt-lab.github.io/assets/img/research/TAGR_RAL_GIF.gif" alt="photo" style="margin-right: 10px; width: 150px;">
+  <figcaption style="margin-top:0;margin-bottom:0;">
+    <a href="https://doi.org/10.48550/arXiv.2510.23954" target="_blank">Tendon-actuated galvanometer robot (TAGR) towards minimally invasive hybrid surgical laser steering</a><br>
+    <em><strong>KK Yamamoto,</strong></em>   
+    <em><strong>B Moradkhani,</strong></em> 
+    <em><strong>TJ Zachem,</strong></em> 
+    <em><strong>PJ Codd,</strong></em> 
+    <em><strong>Y Chitalia,</strong></em>
+    <br>IEEE Robotics and Automation - Letters.
+  </figcaption>
+</figure>
+
+
+<figure style="display:flex;align-items:flex-start;">
   <img align="left" src="https://hrt-lab.github.io/assets/img/research/OncoReach.gif" alt="photo" style="margin-right: 10px; width: 150px;">
   <figcaption style="margin-top:0;margin-bottom:0;">
     <a href="https://doi.org/10.48550/arXiv.2601.13529" target="_blank">The OncoReach Stylet for Brachytherapy: Design Evaluation and Pilot Study</a><br>
@@ -40,7 +54,7 @@ analytics: true
     <em><strong>PJ Codd,</strong></em> 
     <em><strong>Y Chitalia,</strong></em>
     <em><strong>PE Dupont,</strong></em> 
-    <br>Transactions on Medical Robotics and Bionics (T-MRB). 2026 (under review).
+    <br>IEEE Transactions on Medical Robotics and Bionics (T-MRB). 2026.
   </figcaption>
 </figure>
 
