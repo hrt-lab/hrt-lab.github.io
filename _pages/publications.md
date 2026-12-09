@@ -70,7 +70,7 @@ analytics: true
     <em><strong>N Ahn,</strong></em> 
     <em><strong>A Zemmar,</strong></em>
     <em><strong>Y Chitalia</strong></em> 
-    <br>IEEE IROS 2026 
+    <br>IEEE IROS 2026. 
   </figcaption>
 </figure>
 
@@ -84,7 +84,7 @@ analytics: true
     <em><strong>K Sowards,</strong></em> 
     <em><strong>S Silva,</strong></em> 
     <em><strong>Y Chitalia</strong></em> 
-    <br>IEEE IROS 2026 
+    <br>IEEE IROS 2026.
   </figcaption>
 </figure>
 
@@ -97,7 +97,7 @@ analytics: true
     <em><strong>J Klein,</strong></em>     
     <em><strong>B Moradkhani,</strong></em> 
     <em><strong>Y Chitalia</strong></em>
-    <br>2026 International Symposium on Medical Robotics (ISMR). 2026 (accepted).
+    <br>2026 International Symposium on Medical Robotics (ISMR). 2026.
   </figcaption>
 </figure>
 
@@ -110,7 +110,7 @@ analytics: true
     <em><strong>N Ahn,</strong></em>     
     <em><strong>A Sungarian,</strong></em> 
     <em><strong>Y Chitalia</strong></em>
-    <br>2026 International Symposium on Medical Robotics (ISMR). 2026 (accepted).
+    <br>2026 International Symposium on Medical Robotics (ISMR). 2026.
   </figcaption>
 </figure>
 
