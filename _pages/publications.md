@@ -6,6 +6,25 @@ author_profile: true
 analytics: true
 ---
 ## 2026
+
+<figure style="display:flex;align-items:flex-start;">
+  <img align="left" src="https://hrt-lab.github.io/assets/img/research/AIPRISM.gif" alt="photo" style="margin-right: 10px; width: 150px;">
+  <figcaption style="margin-top:0;margin-bottom:0;">
+    <a href="" target="_blank">Some Robots Downstairs: Do robots have a place in Sterile Processing?</a><br>
+    <em><strong>R Sankaranaranayana,</strong></em>   
+    <em><strong>MH Masoudi,</strong></em> 
+    <em><strong>J Fordeck,</strong></em> 
+    <em><strong>P Stuart,</strong></em> 
+    <em><strong>N Ahn,</strong></em>
+    <em><strong>J Noh,</strong></em>
+    <em><strong>J Heibeyn,</strong></em>
+    <em><strong>S Jeong,</strong></em>
+    <em><strong>A Sungarian,</strong></em>
+    <em><strong>Y Chitalia,</strong></em>
+    <br>IEEE Transactions on Biomedical Engineering (IEEE TBME) (Accepted, Dec 2026).
+  </figcaption>
+</figure>
+
 <figure style="display:flex;align-items:flex-start;">
   <img align="left" src="https://hrt-lab.github.io/assets/img/research/TAGR_RAL_GIF.gif" alt="photo" style="margin-right: 10px; width: 150px;">
   <figcaption style="margin-top:0;margin-bottom:0;">
