@@ -10,7 +10,7 @@ analytics: true
 <figure style="display:flex;align-items:flex-start;">
   <img align="left" src="https://hrt-lab.github.io/assets/img/research/AIPRISM.gif" alt="photo" style="margin-right: 10px; width: 150px;">
   <figcaption style="margin-top:0;margin-bottom:0;">
-    <a href="" target="_blank">Some Robots Downstairs: Do robots have a place in Sterile Processing?</a><br>
+    <a href="https://doi.org/10.48550/arXiv.2612.29047" target="_blank">Some Robots Downstairs: Do robots have a place in Sterile Processing?</a><br>
     <em><strong>R Sankaranaranayana,</strong></em>   
     <em><strong>MH Masoudi,</strong></em> 
     <em><strong>J Fordeck,</strong></em> 
